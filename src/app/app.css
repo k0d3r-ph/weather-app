@@ -1,0 +1,104 @@
+:host {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  text-align: center;
+  display: block;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.titulo-principal {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.cidade-icone {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  justify-content: center;
+}
+
+.resultados-clima {
+  margin-top: 25px;
+}
+
+.resultados-clima p {
+  font-size: 1.1rem;
+  color: #333;
+  margin: 8px 0;
+}
+
+.resultados-clima p:last-of-type {
+  font-style: italic;
+  color: #555;
+}
+
+.lista-scroll {
+  display: flex;
+  overflow-x: auto;
+  gap: 15px;
+  padding: 10px 0;
+  flex-wrap: nowrap;
+}
+
+.item-previsao {
+  flex: 0 0 200px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  background-color: #f9f9f9;
+  transition: all 0.3s ease;
+}
+
+.item-previsao:hover {
+  transform: translateY(-5px);
+  background-color: #007bff;
+  color: white;
+  border-color: #0056b3;
+}
+
+.lista-scroll::-webkit-scrollbar {
+  height: 8px;
+}
+
+.lista-scroll::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 4px;
+}
+
+.lista-scroll::-webkit-scrollbar-thumb:hover {
+  background: #aaa;
+}
+
+input[type='text'] {
+  padding: 10px;
+  font-size: 1rem;
+  border: 2px solid #eee;
+  border-radius: 4px;
+  margin: 5px;
+  transition: all 0.2s ease;
+}
+
+input[type='text']:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+button {
+  padding: 10px 15px;
+  font-size: 1rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  margin: 5px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
