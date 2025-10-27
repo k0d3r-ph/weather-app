@@ -109,7 +109,9 @@ export class App implements OnInit {
         localStorage.setItem('ultimaCidadePesquisada', cidade);
       },
       error: (erro) => {
-        this.erroApi.set(erro);
+        this.erroApi.set({
+          error: { message: 'Cidade não encontrada.' },
+        });
         this.carregando.set(false);
         this.cidade.set('');
         console.error('Erro no forkJoin:', erro);
