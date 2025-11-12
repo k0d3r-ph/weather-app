@@ -37,7 +37,6 @@ export class App implements OnInit {
           const lon = posicao.coords.longitude;
           const climaAtualCall = this.weatherService.buscarClimaPorCoords(lat, lon);
           const previsaoCall = this.weatherService.buscarPrevisaoPorCoords(lat, lon);
-          console.log(`Localização: lat=${lat}, lon=${lon}`);
 
           forkJoin({
             clima: climaAtualCall,
@@ -46,6 +45,8 @@ export class App implements OnInit {
             next: (respostas) => {
               this.dadosClima.set(respostas.clima);
               this.dadosPrevisao.set(respostas.previsao);
+
+              console.log(this.dadosClima());
 
               this.carregando.set(false);
               this.cidade.set('');
